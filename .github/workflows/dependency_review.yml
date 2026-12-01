@@ -8,4 +8,4 @@ permissions:
 
 jobs:
   dependency-review:
-    uses: appsecdemos/reusable-workflows/.github/workflows/pr_dependency_review.yml@v1.3.0
+    uses: appsecdemos/reusable-workflows/.github/workflows/pr_dependency_review.yml@v1.4.0
