@@ -103,4 +103,4 @@ jobs:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     permissions:
       contents: write
-    uses: appsecdemos/reusable-workflows/.github/workflows/semantic_release.yml@v1.3.0
+    uses: appsecdemos/reusable-workflows/.github/workflows/semantic_release.yml@v1.4.0
